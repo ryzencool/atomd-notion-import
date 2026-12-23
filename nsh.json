@@ -1,0 +1,36 @@
+{
+  "name": "notion-import",
+  "id": "dev.atomd.plugin.notion-import",
+  "version": "0.1.0",
+  "build": 1,
+  "entry": "App.tsx",
+  "theme": "atomd/theme.json",
+  "capabilities": {
+    "host": [
+      "atomd.app.openUrl",
+      "atomd.data.download",
+      "atomd.dialog.confirm",
+      "atomd.dialog.show",
+      "atomd.settings.get",
+      "atomd.settings.set",
+      "atomd.statusBar.set",
+      "atomd.storage.batch",
+      "atomd.storage.list",
+      "atomd.toast.show",
+      "atomd.vault.create",
+      "atomd.vault.queryFiles",
+      "atomd.vault.read",
+      "atomd.vault.write",
+      "atomd.view.render",
+      "atomd.workspace.openFile"
+    ],
+    "network": { "hosts": ["api.notion.com", "*.amazonaws.com", "www.notion.so", "file.notion.so"] }
+  },
+  "resolve": {
+    "alias": {
+      "atomd": "./atomd/index.ts",
+      "atomd/panel": "./atomd/panel.tsx",
+      "atomd/test": "./atomd/test.ts"
+    }
+  }
+}

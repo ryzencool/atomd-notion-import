@@ -1,0 +1,35 @@
+{
+  "$schema": "./atomd/manifest.schema.json",
+  "id": "notion-import",
+  "name": "%plugin.name%",
+  "version": "0.1.0",
+  "description": "%plugin.description%",
+  "author": "Ryzen",
+  "authorUrl": "https://github.com/ryzencool",
+  "repo": "ryzencool/atomd-notion-import",
+  "icon": "icon.svg",
+  "api": 2,
+  "minApi": "2.2",
+  "contributes": {
+    "commands": [
+      { "id": "notion-import.import", "title": "%command.import%", "icon": "download" }
+    ],
+    "settings": [
+      { "key": "token", "type": "secret", "title": "%setting.token%" },
+      { "key": "folder", "type": "string", "title": "%setting.folder%", "default": "Notion", "scope": "synced" },
+      {
+        "key": "mode", "type": "select", "title": "%setting.mode%", "default": "update", "scope": "synced",
+        "options": [
+          { "value": "update", "label": "%mode.update%" },
+          { "value": "skip", "label": "%mode.skip%" },
+          { "value": "copy", "label": "%mode.copy%" }
+        ]
+      }
+    ],
+    "settingsView": { "kind": "spec" }
+  },
+  "grants": {
+    "host": ["atomd.dialog.show"],
+    "network": { "hosts": ["api.notion.com", "*.amazonaws.com", "www.notion.so", "file.notion.so"] }
+  }
+}
