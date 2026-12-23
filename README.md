@@ -60,3 +60,5 @@ atomd plugin build --out ./dist
 ```
 
 转换规则参考了 [Obsidian Importer](https://github.com/obsidianmd/obsidian-importer)（MIT，见 [NOTICE](NOTICE)）。
+
+Notion 的名称和标志归 Notion Labs, Inc. 所有；本插件不是 Notion 官方出品。

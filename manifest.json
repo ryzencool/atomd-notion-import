@@ -2,7 +2,7 @@
   "$schema": "./atomd/manifest.schema.json",
   "id": "notion-import",
   "name": "%plugin.name%",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "%plugin.description%",
   "author": "Ryzen",
   "authorUrl": "https://github.com/ryzencool",
